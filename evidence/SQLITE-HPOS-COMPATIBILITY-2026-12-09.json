@@ -1,0 +1,116 @@
+{
+  "validatedAt": "2026-12-09T06:58:37.646Z",
+  "runtime": {
+    "wp": "7.2",
+    "php": "8.3",
+    "woocommerce": "11.3.1",
+    "storefront": "4.6.2",
+    "sqliteHpos": true
+  },
+  "strictLoopbackListeners": [
+    {
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 9411,
+      "OwningProcess": 10212
+    }
+  ],
+  "timing": {
+    "coldInstallStartupMs": 45668,
+    "provisionedStartupMs": 100151
+  },
+  "resources": {
+    "procCount": 4,
+    "workingSetMB": 1574.9,
+    "wpSiteDiskMB": 196.8
+  },
+  "provision": {
+    "ok": true,
+    "errors": [],
+    "createdParents": 27,
+    "createdVariations": 12,
+    "totalProducts": 27,
+    "totalVariations": 12,
+    "totalPages": 11,
+    "totalCategories": 10,
+    "attachmentsCreated": 32,
+    "hposEnabled": "yes",
+    "pageIds": {
+      "home": 11,
+      "shop": 6,
+      "cart": 7,
+      "checkout": 8,
+      "my-account": 9,
+      "size-guide-and-care": 16,
+      "about": 17,
+      "shipping-and-returns": 18,
+      "contact": 19,
+      "privacy-policy": 3
+    },
+    "wcTables": [
+      "wp_wc_admin_note_actions",
+      "wp_wc_admin_notes",
+      "wp_wc_category_lookup",
+      "wp_wc_customer_lookup",
+      "wp_wc_download_log",
+      "wp_wc_order_addresses",
+      "wp_wc_order_coupon_lookup",
+      "wp_wc_order_operational_data",
+      "wp_wc_order_product_lookup",
+      "wp_wc_order_stats",
+      "wp_wc_order_tax_lookup",
+      "wp_wc_orders",
+      "wp_wc_orders_meta",
+      "wp_wc_product_attributes_lookup",
+      "wp_wc_product_download_directories",
+      "wp_wc_product_meta_lookup",
+      "wp_wc_rate_limits",
+      "wp_wc_reserved_stock",
+      "wp_wc_stock_notificationmeta",
+      "wp_wc_stock_notifications",
+      "wp_wc_tax_rate_classes",
+      "wp_wc_webhooks"
+    ],
+    "sqliteExists": true,
+    "sqliteBytes": 1515520
+  },
+  "externalRequestsCount": 10,
+  "externalRequestsSample": [
+    "https://s.w.org/images/core/emoji/17.0.2/svg/1f50d.svg",
+    "https://s.w.org/images/core/emoji/17.0.2/svg/1f50d.svg",
+    "https://s.w.org/images/core/emoji/17.0.2/svg/1f50d.svg",
+    "https://s.w.org/images/core/emoji/17.0.2/svg/1f50d.svg",
+    "https://s.w.org/images/core/emoji/17.0.2/svg/1f50d.svg",
+    "https://s.w.org/images/core/emoji/17.0.2/svg/1f50d.svg",
+    "https://secure.gravatar.com/avatar/8c9689fb60bd7c4c56112540c064fea2dea8e61c4e527dd53f7adfea094b490b?s=28&d=mm&r=g",
+    "https://secure.gravatar.com/avatar/8e1606e6fba450a9362af43874c1b2dfad34c782e33d0a51e1b46c18a2a567dd?s=50&d=mm&r=g",
+    "https://secure.gravatar.com/avatar/8c9689fb60bd7c4c56112540c064fea2dea8e61c4e527dd53f7adfea094b490b?s=28&d=mm&r=g",
+    "https://secure.gravatar.com/avatar/8c9689fb60bd7c4c56112540c064fea2dea8e61c4e527dd53f7adfea094b490b?s=28&d=mm&r=g"
+  ],
+  "e2eChecks": {
+    "homeStatus": 200,
+    "shopStatus": 200,
+    "shopPage2Status": 200,
+    "categoryStatus": 200,
+    "colorFilterStatus": 200,
+    "filteredProductCount": 4,
+    "jacketOutOfStockText": "Jacket $25.00 This is a simple product. Out of stock SKU: woo-fashion-jacket Category: Jackets",
+    "jacketAddBtnCount": 0,
+    "variantPriceText": "$15.00",
+    "stockBeforeText": "12 in stock",
+    "cartRowsCount": 2,
+    "cartHasBothItems": true,
+    "orderReceivedUrl": "http://127.0.0.1:9411/checkout/order-received/99/?key=wc_order_D5uHH6H6GX5zC",
+    "orderId": 99,
+    "stockAfterText": "11 in stock",
+    "contactConfirmText": "Demo inquiry recorded locally in WordPress SQLite (zero external email sent). Reference #1.",
+    "orderPresentInHposAdmin": true,
+    "wcProductsCountText": "27 items"
+  },
+  "hasFatalError": false,
+  "cleanBackup": {
+    "zipPath": "demo-02-provision-clean.zip (internal path scrubbed)",
+    "bytes": 42252938,
+    "mb": 40.3,
+    "sha256": "8831e8d5cfe82bbee3ccd8451a03f0709d66eaf1cbd4362f3390218caeed8aa2"
+  }
+}

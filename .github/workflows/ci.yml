@@ -1,0 +1,24 @@
+name: Verify WooCommerce Custom PHP Syntax, CSV Pins & Repo Hygiene
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify-php-and-repo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+      - name: PHP lint custom WooCommerce plugin, child theme, drop-in & seed scripts
+        run: |
+          find custom-assets scripts -name '*.php' -print0 | xargs -0 -n1 php -l
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify CSV sample data, excluded media policy & clean Markdown links
+        run: python scripts/verify_clean_repo.py

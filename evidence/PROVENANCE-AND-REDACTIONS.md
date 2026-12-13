@@ -1,0 +1,5 @@
+# Source Provenance & Publication Redactions — `seo-demo-woocommerce` (`DEMO-02`)
+
+- **Internal Source Provenance:** Exported cleanly from accepted `DEMO-02` WooCommerce lab simulation and verified archive `demo-02-final-v2.zip` (`903/903` independently verified archive hashes, `.ht.sqlite` SHA-256 `9f667421...`).
+- **Third-Party Photo Exclusion (`Section 16` Asset Boundary):** Excluded all `32` mirrored third-party sample product JPGs/JPEGs (`vendor-pins/product-images/`) and derived `products-webp/` images to avoid redistributing unclear Pexels/`@cottonbro`/`woocommercecore` photography directly in this repo. Anyone reproducing the store locally can run `node scripts/pin-upstream-assets.mjs` against official WooCommerce sample URLs recorded in `vendor-pins/PIN-MANIFEST.json`.
+- **Additional Exclusions & Path Normalization:** Excluded full `wp-site/`, `.ht.sqlite`, plugin/theme binary `.zip` archives, and raw standalone LHR JSON blobs; normalized absolute Windows paths across `scripts/*.mjs`, `generate-demo-images.py`, and evidence JSONs.

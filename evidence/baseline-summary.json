@@ -1,0 +1,1264 @@
+{
+  "auditedAt": "2026-12-09T07:42:10.125Z",
+  "mode": "baseline",
+  "strictLoopbackListeners": [
+    {
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 9411,
+      "OwningProcess": 9240
+    }
+  ],
+  "rankxSummary": {
+    "pageReports": [
+      {
+        "slug": "home",
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/",
+        "title": "Home",
+        "description": null,
+        "canonical": null,
+        "robots": "max-image-preview:large",
+        "words": 264,
+        "chars": 1808,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 0,
+        "jsonLdTypes": [],
+        "counts": {
+          "error": 0,
+          "warn": 5,
+          "info": 3
+        },
+        "findingRules": [
+          "warn:meta-description",
+          "warn:canonical",
+          "warn:og-image",
+          "warn:img-dimensions",
+          "warn:lcp-lazy",
+          "info:server-text",
+          "info:json-ld",
+          "info:answer-first"
+        ]
+      },
+      {
+        "slug": "shop",
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/shop/",
+        "title": "Shop \u2013 VexaCraft Outfitters",
+        "description": null,
+        "canonical": "http://127.0.0.1:9411/shop/",
+        "robots": "max-image-preview:large",
+        "words": 333,
+        "chars": 2026,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 0,
+        "jsonLdTypes": [],
+        "counts": {
+          "error": 0,
+          "warn": 2,
+          "info": 4
+        },
+        "findingRules": [
+          "warn:meta-description",
+          "warn:og-image",
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld",
+          "info:answer-first"
+        ]
+      },
+      {
+        "slug": "category-clothing",
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/product-category/clothing/",
+        "title": "VexaCraft Outfitters Store Category",
+        "description": null,
+        "canonical": "http://127.0.0.1:9411/product-category/clothing/",
+        "robots": "max-image-preview:large",
+        "words": 333,
+        "chars": 2036,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 0,
+        "jsonLdTypes": [],
+        "counts": {
+          "error": 0,
+          "warn": 2,
+          "info": 4
+        },
+        "findingRules": [
+          "warn:meta-description",
+          "warn:og-image",
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld",
+          "info:answer-first"
+        ]
+      },
+      {
+        "slug": "product-hoodie-logo",
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/product/hoodie-with-logo/",
+        "title": "Hoodie with Logo \u2013 VexaCraft Outfitters",
+        "description": null,
+        "canonical": null,
+        "robots": "max-image-preview:large",
+        "words": 289,
+        "chars": 1899,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 2,
+        "jsonLdTypes": [
+          "AggregateRating",
+          "Brand",
+          "Offer",
+          "Organization",
+          "Product"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 3,
+          "info": 3
+        },
+        "findingRules": [
+          "warn:meta-description",
+          "warn:canonical",
+          "warn:og-image",
+          "info:server-text",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      {
+        "slug": "product-vneck-tee",
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/product/v-neck-t-shirt/",
+        "title": "V-Neck T-Shirt \u2013 VexaCraft Outfitters",
+        "description": null,
+        "canonical": null,
+        "robots": "max-image-preview:large",
+        "words": 299,
+        "chars": 1980,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 2,
+        "jsonLdTypes": [
+          "AggregateRating",
+          "Brand",
+          "Offer",
+          "Organization",
+          "Product"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 3,
+          "info": 3
+        },
+        "findingRules": [
+          "warn:meta-description",
+          "warn:canonical",
+          "warn:og-image",
+          "info:server-text",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      {
+        "slug": "product-jacket",
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/product/jacket/",
+        "title": "Jacket \u2013 VexaCraft Outfitters",
+        "description": null,
+        "canonical": null,
+        "robots": "max-image-preview:large",
+        "words": 232,
+        "chars": 1560,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 2,
+        "jsonLdTypes": [
+          "AggregateRating",
+          "Brand",
+          "Offer",
+          "Organization",
+          "Product"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 3,
+          "info": 3
+        },
+        "findingRules": [
+          "warn:meta-description",
+          "warn:canonical",
+          "warn:og-image",
+          "info:server-text",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      {
+        "slug": "size-guide",
+        "exitCode": 1,
+        "url": "http://127.0.0.1:9411/size-guide-and-care/",
+        "title": "Apparel Size Guide & Fabric Care \u2013 VexaCraft Outfitters",
+        "description": null,
+        "canonical": null,
+        "robots": "max-image-preview:large",
+        "words": 168,
+        "chars": 1112,
+        "h1Count": 1,
+        "jsonLdErrors": 1,
+        "jsonLdCount": 1,
+        "jsonLdTypes": [],
+        "counts": {
+          "error": 1,
+          "warn": 3,
+          "info": 2
+        },
+        "findingRules": [
+          "error:json-ld-parse",
+          "warn:meta-description",
+          "warn:canonical",
+          "warn:og-image",
+          "info:server-text",
+          "info:answer-first"
+        ]
+      },
+      {
+        "slug": "contact",
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/contact/",
+        "title": "Contact Support \u2013 VexaCraft Outfitters",
+        "description": null,
+        "canonical": null,
+        "robots": "max-image-preview:large",
+        "words": 132,
+        "chars": 900,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 0,
+        "jsonLdTypes": [],
+        "counts": {
+          "error": 0,
+          "warn": 3,
+          "info": 3
+        },
+        "findingRules": [
+          "warn:meta-description",
+          "warn:canonical",
+          "warn:og-image",
+          "info:server-text",
+          "info:json-ld",
+          "info:answer-first"
+        ]
+      }
+    ],
+    "crawlFindings": [
+      {
+        "level": "error",
+        "rule": "noindex-in-sitemap",
+        "message": "http://127.0.0.1:9411/cart/ is in the sitemap but asks not to be indexed: <meta name=\"robots\"> (search engines)",
+        "affects": 1,
+        "urls": [
+          "http://127.0.0.1:9411/cart/"
+        ]
+      },
+      {
+        "level": "error",
+        "rule": "noindex-in-sitemap",
+        "message": "http://127.0.0.1:9411/my-account/ is in the sitemap but asks not to be indexed: <meta name=\"robots\"> (search engines)",
+        "affects": 1,
+        "urls": [
+          "http://127.0.0.1:9411/my-account/"
+        ]
+      },
+      {
+        "level": "warn",
+        "rule": "missing-description",
+        "message": "67 indexable pages have no meta description: http://127.0.0.1:9411/, http://127.0.0.1:9411/product/legacy-fleece-hoodie-2023/, http://127.0.0.1:9411/shop/, http://127.0.0.1:9411/product-category/clothing/, http://127.0.0.1:9411/size-guide-and-care/ and 62 more",
+        "affects": 67,
+        "urls": [
+          "http://127.0.0.1:9411/",
+          "http://127.0.0.1:9411/product/legacy-fleece-hoodie-2023/",
+          "http://127.0.0.1:9411/shop/",
+          "http://127.0.0.1:9411/product-category/clothing/",
+          "http://127.0.0.1:9411/size-guide-and-care/",
+          "http://127.0.0.1:9411/shipping-and-returns/",
+          "http://127.0.0.1:9411/contact/",
+          "http://127.0.0.1:9411/product/hoodie-with-logo/",
+          "http://127.0.0.1:9411/?add-to-cart=30",
+          "http://127.0.0.1:9411/product/v-neck-t-shirt/",
+          "http://127.0.0.1:9411/product/hat/",
+          "http://127.0.0.1:9411/?add-to-cart=79",
+          "http://127.0.0.1:9411/product/shirt-green/",
+          "http://127.0.0.1:9411/?add-to-cart=77",
+          "http://127.0.0.1:9411/product/jacket/",
+          "http://127.0.0.1:9411/product/shirt-cream/",
+          "http://127.0.0.1:9411/product/shoes/",
+          "http://127.0.0.1:9411/?add-to-cart=71",
+          "http://127.0.0.1:9411/product/socks/",
+          "http://127.0.0.1:9411/product-category/clothing/accessories/",
+          "http://127.0.0.1:9411/product-category/decor/",
+          "http://127.0.0.1:9411/product-category/clothing/hoodies/",
+          "http://127.0.0.1:9411/product-category/clothing/jackets/",
+          "http://127.0.0.1:9411/product-category/music/",
+          "http://127.0.0.1:9411/product-category/clothing/shirts/",
+          "http://127.0.0.1:9411/product-category/clothing/sweater/",
+          "http://127.0.0.1:9411/product-category/clothing/tshirts/",
+          "http://127.0.0.1:9411/privacy-policy/",
+          "http://127.0.0.1:9411/shop/page/2/",
+          "http://127.0.0.1:9411/shop/page/3/",
+          "http://127.0.0.1:9411/product/album/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=50",
+          "http://127.0.0.1:9411/product/beanie/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=34",
+          "http://127.0.0.1:9411/product/beanie-with-logo/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=56",
+          "http://127.0.0.1:9411/product/belt/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=36",
+          "http://127.0.0.1:9411/product/blouse/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=65",
+          "http://127.0.0.1:9411/product/cap/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=38",
+          "http://127.0.0.1:9411/shop/?add-to-cart=79",
+          "http://127.0.0.1:9411/product/hoodie/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=30",
+          "http://127.0.0.1:9411/product/hoodie-with-zipper/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=44",
+          "http://127.0.0.1:9411/product/logo-collection/",
+          "http://127.0.0.1:9411/shop/?filter_color=beige",
+          "http://127.0.0.1:9411/shop/?filter_color=blue",
+          "http://127.0.0.1:9411/shop/?filter_color=gray",
+          "http://127.0.0.1:9411/shop/?filter_color=green",
+          "http://127.0.0.1:9411/shop/?filter_color=red",
+          "http://127.0.0.1:9411/shop/?filter_color=yellow",
+          "http://127.0.0.1:9411/shop/?filter_size=large",
+          "http://127.0.0.1:9411/shop/?filter_size=medium",
+          "http://127.0.0.1:9411/shop/?filter_size=small",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=34",
+          "http://127.0.0.1:9411/product-category/clothing/page/2/",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=56",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=36",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=65",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=38",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=79",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=30",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=44",
+          "http://127.0.0.1:9411/product/long-sleeve-tee/"
+        ]
+      },
+      {
+        "level": "warn",
+        "rule": "noindex-linked",
+        "message": "http://127.0.0.1:9411/cart/ asks not to be indexed (<meta name=\"robots\"> (search engines)) but 67 pages link to it: http://127.0.0.1:9411/, http://127.0.0.1:9411/shop/, http://127.0.0.1:9411/product-category/clothing/, http://127.0.0.1:9411/size-guide-and-care/, http://127.0.0.1:9411/shipping-and-returns/ and 62 more",
+        "affects": 67,
+        "urls": [
+          "http://127.0.0.1:9411/cart/",
+          "http://127.0.0.1:9411/",
+          "http://127.0.0.1:9411/shop/",
+          "http://127.0.0.1:9411/product-category/clothing/",
+          "http://127.0.0.1:9411/size-guide-and-care/",
+          "http://127.0.0.1:9411/shipping-and-returns/",
+          "http://127.0.0.1:9411/contact/",
+          "http://127.0.0.1:9411/product/hoodie-with-logo/",
+          "http://127.0.0.1:9411/?add-to-cart=30",
+          "http://127.0.0.1:9411/product/v-neck-t-shirt/",
+          "http://127.0.0.1:9411/product/hat/",
+          "http://127.0.0.1:9411/?add-to-cart=79",
+          "http://127.0.0.1:9411/product/shirt-green/",
+          "http://127.0.0.1:9411/?add-to-cart=77",
+          "http://127.0.0.1:9411/product/jacket/",
+          "http://127.0.0.1:9411/product/shirt-cream/",
+          "http://127.0.0.1:9411/product/shoes/",
+          "http://127.0.0.1:9411/?add-to-cart=71",
+          "http://127.0.0.1:9411/product/socks/",
+          "http://127.0.0.1:9411/product-category/clothing/accessories/",
+          "http://127.0.0.1:9411/product-category/decor/",
+          "http://127.0.0.1:9411/product-category/clothing/hoodies/",
+          "http://127.0.0.1:9411/product-category/clothing/jackets/",
+          "http://127.0.0.1:9411/product-category/music/",
+          "http://127.0.0.1:9411/product-category/clothing/shirts/",
+          "http://127.0.0.1:9411/product-category/clothing/sweater/",
+          "http://127.0.0.1:9411/product-category/clothing/tshirts/",
+          "http://127.0.0.1:9411/privacy-policy/",
+          "http://127.0.0.1:9411/my-account/",
+          "http://127.0.0.1:9411/shop/page/2/",
+          "http://127.0.0.1:9411/shop/page/3/",
+          "http://127.0.0.1:9411/product/album/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=50",
+          "http://127.0.0.1:9411/product/beanie/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=34",
+          "http://127.0.0.1:9411/product/beanie-with-logo/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=56",
+          "http://127.0.0.1:9411/product/belt/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=36",
+          "http://127.0.0.1:9411/product/blouse/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=65",
+          "http://127.0.0.1:9411/product/cap/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=38",
+          "http://127.0.0.1:9411/shop/?add-to-cart=79",
+          "http://127.0.0.1:9411/product/hoodie/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=30",
+          "http://127.0.0.1:9411/product/hoodie-with-zipper/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=44",
+          "http://127.0.0.1:9411/product/logo-collection/",
+          "http://127.0.0.1:9411/shop/?filter_color=beige",
+          "http://127.0.0.1:9411/shop/?filter_color=blue",
+          "http://127.0.0.1:9411/shop/?filter_color=gray",
+          "http://127.0.0.1:9411/shop/?filter_color=green",
+          "http://127.0.0.1:9411/shop/?filter_color=red",
+          "http://127.0.0.1:9411/shop/?filter_color=yellow",
+          "http://127.0.0.1:9411/shop/?filter_size=large",
+          "http://127.0.0.1:9411/shop/?filter_size=medium",
+          "http://127.0.0.1:9411/shop/?filter_size=small",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=34",
+          "http://127.0.0.1:9411/product-category/clothing/page/2/",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=56",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=36",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=65",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=38",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=79",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=30",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=44",
+          "http://127.0.0.1:9411/product/long-sleeve-tee/"
+        ]
+      },
+      {
+        "level": "warn",
+        "rule": "noindex-linked",
+        "message": "http://127.0.0.1:9411/my-account/ asks not to be indexed (<meta name=\"robots\"> (search engines)) but 67 pages link to it: http://127.0.0.1:9411/, http://127.0.0.1:9411/shop/, http://127.0.0.1:9411/product-category/clothing/, http://127.0.0.1:9411/size-guide-and-care/, http://127.0.0.1:9411/shipping-and-returns/ and 62 more",
+        "affects": 67,
+        "urls": [
+          "http://127.0.0.1:9411/my-account/",
+          "http://127.0.0.1:9411/",
+          "http://127.0.0.1:9411/shop/",
+          "http://127.0.0.1:9411/product-category/clothing/",
+          "http://127.0.0.1:9411/size-guide-and-care/",
+          "http://127.0.0.1:9411/shipping-and-returns/",
+          "http://127.0.0.1:9411/cart/",
+          "http://127.0.0.1:9411/contact/",
+          "http://127.0.0.1:9411/product/hoodie-with-logo/",
+          "http://127.0.0.1:9411/?add-to-cart=30",
+          "http://127.0.0.1:9411/product/v-neck-t-shirt/",
+          "http://127.0.0.1:9411/product/hat/",
+          "http://127.0.0.1:9411/?add-to-cart=79",
+          "http://127.0.0.1:9411/product/shirt-green/",
+          "http://127.0.0.1:9411/?add-to-cart=77",
+          "http://127.0.0.1:9411/product/jacket/",
+          "http://127.0.0.1:9411/product/shirt-cream/",
+          "http://127.0.0.1:9411/product/shoes/",
+          "http://127.0.0.1:9411/?add-to-cart=71",
+          "http://127.0.0.1:9411/product/socks/",
+          "http://127.0.0.1:9411/product-category/clothing/accessories/",
+          "http://127.0.0.1:9411/product-category/decor/",
+          "http://127.0.0.1:9411/product-category/clothing/hoodies/",
+          "http://127.0.0.1:9411/product-category/clothing/jackets/",
+          "http://127.0.0.1:9411/product-category/music/",
+          "http://127.0.0.1:9411/product-category/clothing/shirts/",
+          "http://127.0.0.1:9411/product-category/clothing/sweater/",
+          "http://127.0.0.1:9411/product-category/clothing/tshirts/",
+          "http://127.0.0.1:9411/privacy-policy/",
+          "http://127.0.0.1:9411/shop/page/2/",
+          "http://127.0.0.1:9411/shop/page/3/",
+          "http://127.0.0.1:9411/product/album/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=50",
+          "http://127.0.0.1:9411/product/beanie/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=34",
+          "http://127.0.0.1:9411/product/beanie-with-logo/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=56",
+          "http://127.0.0.1:9411/product/belt/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=36",
+          "http://127.0.0.1:9411/product/blouse/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=65",
+          "http://127.0.0.1:9411/product/cap/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=38",
+          "http://127.0.0.1:9411/shop/?add-to-cart=79",
+          "http://127.0.0.1:9411/product/hoodie/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=30",
+          "http://127.0.0.1:9411/product/hoodie-with-zipper/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=44",
+          "http://127.0.0.1:9411/product/logo-collection/",
+          "http://127.0.0.1:9411/shop/?filter_color=beige",
+          "http://127.0.0.1:9411/shop/?filter_color=blue",
+          "http://127.0.0.1:9411/shop/?filter_color=gray",
+          "http://127.0.0.1:9411/shop/?filter_color=green",
+          "http://127.0.0.1:9411/shop/?filter_color=red",
+          "http://127.0.0.1:9411/shop/?filter_color=yellow",
+          "http://127.0.0.1:9411/shop/?filter_size=large",
+          "http://127.0.0.1:9411/shop/?filter_size=medium",
+          "http://127.0.0.1:9411/shop/?filter_size=small",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=34",
+          "http://127.0.0.1:9411/product-category/clothing/page/2/",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=56",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=36",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=65",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=38",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=79",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=30",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=44",
+          "http://127.0.0.1:9411/product/long-sleeve-tee/"
+        ]
+      },
+      {
+        "level": "warn",
+        "rule": "not-in-sitemap",
+        "message": "34 indexable pages linked internally are not in the sitemap: http://127.0.0.1:9411/product/legacy-fleece-hoodie-2023/, http://127.0.0.1:9411/?add-to-cart=30, http://127.0.0.1:9411/?add-to-cart=79, http://127.0.0.1:9411/?add-to-cart=77, http://127.0.0.1:9411/?add-to-cart=71 and 29 more. List every canonical URL you want indexed.",
+        "affects": 34,
+        "urls": [
+          "http://127.0.0.1:9411/product/legacy-fleece-hoodie-2023/",
+          "http://127.0.0.1:9411/?add-to-cart=30",
+          "http://127.0.0.1:9411/?add-to-cart=79",
+          "http://127.0.0.1:9411/?add-to-cart=77",
+          "http://127.0.0.1:9411/?add-to-cart=71",
+          "http://127.0.0.1:9411/shop/page/2/",
+          "http://127.0.0.1:9411/shop/page/3/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=50",
+          "http://127.0.0.1:9411/shop/?add-to-cart=34",
+          "http://127.0.0.1:9411/shop/?add-to-cart=56",
+          "http://127.0.0.1:9411/shop/?add-to-cart=36",
+          "http://127.0.0.1:9411/shop/?add-to-cart=65",
+          "http://127.0.0.1:9411/shop/?add-to-cart=38",
+          "http://127.0.0.1:9411/shop/?add-to-cart=79",
+          "http://127.0.0.1:9411/shop/?add-to-cart=30",
+          "http://127.0.0.1:9411/shop/?add-to-cart=44",
+          "http://127.0.0.1:9411/shop/?filter_color=beige",
+          "http://127.0.0.1:9411/shop/?filter_color=blue",
+          "http://127.0.0.1:9411/shop/?filter_color=gray",
+          "http://127.0.0.1:9411/shop/?filter_color=green",
+          "http://127.0.0.1:9411/shop/?filter_color=red",
+          "http://127.0.0.1:9411/shop/?filter_color=yellow",
+          "http://127.0.0.1:9411/shop/?filter_size=large",
+          "http://127.0.0.1:9411/shop/?filter_size=medium",
+          "http://127.0.0.1:9411/shop/?filter_size=small",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=34",
+          "http://127.0.0.1:9411/product-category/clothing/page/2/",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=56",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=36",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=65",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=38",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=79",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=30",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=44"
+        ]
+      },
+      {
+        "level": "warn",
+        "rule": "duplicate-title",
+        "message": "19 indexable pages share the title \"Shop \u2013 VexaCraft Outfitters\": http://127.0.0.1:9411/shop/, http://127.0.0.1:9411/shop/?add-to-cart=50, http://127.0.0.1:9411/shop/?add-to-cart=34, http://127.0.0.1:9411/shop/?add-to-cart=56, http://127.0.0.1:9411/shop/?add-to-cart=36 and 14 more",
+        "affects": 19,
+        "urls": [
+          "http://127.0.0.1:9411/shop/",
+          "http://127.0.0.1:9411/shop/?add-to-cart=50",
+          "http://127.0.0.1:9411/shop/?add-to-cart=34",
+          "http://127.0.0.1:9411/shop/?add-to-cart=56",
+          "http://127.0.0.1:9411/shop/?add-to-cart=36",
+          "http://127.0.0.1:9411/shop/?add-to-cart=65",
+          "http://127.0.0.1:9411/shop/?add-to-cart=38",
+          "http://127.0.0.1:9411/shop/?add-to-cart=79",
+          "http://127.0.0.1:9411/shop/?add-to-cart=30",
+          "http://127.0.0.1:9411/shop/?add-to-cart=44",
+          "http://127.0.0.1:9411/shop/?filter_color=beige",
+          "http://127.0.0.1:9411/shop/?filter_color=blue",
+          "http://127.0.0.1:9411/shop/?filter_color=gray",
+          "http://127.0.0.1:9411/shop/?filter_color=green",
+          "http://127.0.0.1:9411/shop/?filter_color=red",
+          "http://127.0.0.1:9411/shop/?filter_color=yellow",
+          "http://127.0.0.1:9411/shop/?filter_size=large",
+          "http://127.0.0.1:9411/shop/?filter_size=medium",
+          "http://127.0.0.1:9411/shop/?filter_size=small"
+        ]
+      },
+      {
+        "level": "warn",
+        "rule": "duplicate-title",
+        "message": "18 indexable pages share the title \"VexaCraft Outfitters Store Category\": http://127.0.0.1:9411/product-category/clothing/, http://127.0.0.1:9411/product-category/clothing/accessories/, http://127.0.0.1:9411/product-category/decor/, http://127.0.0.1:9411/product-category/clothing/hoodies/, http://127.0.0.1:9411/product-category/clothing/jackets/ and 13 more",
+        "affects": 18,
+        "urls": [
+          "http://127.0.0.1:9411/product-category/clothing/",
+          "http://127.0.0.1:9411/product-category/clothing/accessories/",
+          "http://127.0.0.1:9411/product-category/decor/",
+          "http://127.0.0.1:9411/product-category/clothing/hoodies/",
+          "http://127.0.0.1:9411/product-category/clothing/jackets/",
+          "http://127.0.0.1:9411/product-category/music/",
+          "http://127.0.0.1:9411/product-category/clothing/shirts/",
+          "http://127.0.0.1:9411/product-category/clothing/sweater/",
+          "http://127.0.0.1:9411/product-category/clothing/tshirts/",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=34",
+          "http://127.0.0.1:9411/product-category/clothing/page/2/",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=56",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=36",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=65",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=38",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=79",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=30",
+          "http://127.0.0.1:9411/product-category/clothing/?add-to-cart=44"
+        ]
+      },
+      {
+        "level": "warn",
+        "rule": "redirect-chain",
+        "message": "http://127.0.0.1:9411/old-catalog/ redirects 2 times (302 > 302) to http://127.0.0.1:9411/old-catalog/; linked from 5 pages: http://127.0.0.1:9411/, http://127.0.0.1:9411/?add-to-cart=30, http://127.0.0.1:9411/?add-to-cart=79, http://127.0.0.1:9411/?add-to-cart=77, http://127.0.0.1:9411/?add-to-cart=71. Link to the final URL, and redirect straight to it.",
+        "affects": 5,
+        "urls": [
+          "http://127.0.0.1:9411/old-catalog/",
+          "http://127.0.0.1:9411/",
+          "http://127.0.0.1:9411/?add-to-cart=30",
+          "http://127.0.0.1:9411/?add-to-cart=79",
+          "http://127.0.0.1:9411/?add-to-cart=77",
+          "http://127.0.0.1:9411/?add-to-cart=71"
+        ]
+      },
+      {
+        "level": "warn",
+        "rule": "duplicate-title",
+        "message": "5 indexable pages share the title \"Home\": http://127.0.0.1:9411/, http://127.0.0.1:9411/?add-to-cart=30, http://127.0.0.1:9411/?add-to-cart=79, http://127.0.0.1:9411/?add-to-cart=77, http://127.0.0.1:9411/?add-to-cart=71",
+        "affects": 5,
+        "urls": [
+          "http://127.0.0.1:9411/",
+          "http://127.0.0.1:9411/?add-to-cart=30",
+          "http://127.0.0.1:9411/?add-to-cart=79",
+          "http://127.0.0.1:9411/?add-to-cart=77",
+          "http://127.0.0.1:9411/?add-to-cart=71"
+        ]
+      },
+      {
+        "level": "not-checked",
+        "rule": "capped",
+        "message": "the crawl stopped at --max 70: 182 linked URL(s) and 7 further sitemap URL(s) were not fetched, so their status, fields and links were not checked. Raise --max for a fuller crawl.",
+        "affects": 189,
+        "urls": []
+      },
+      {
+        "level": "not-checked",
+        "rule": "unreachable",
+        "message": "1 URL(s) did not answer after one retry: http://127.0.0.1:9411/old-catalog/ (timed out after 15000 ms)",
+        "affects": 1,
+        "urls": []
+      },
+      {
+        "level": "not-checked",
+        "rule": "sitemap-orphan",
+        "message": "the crawl stopped at 70 URLs before following every internal link, so sitemap URLs that no page links to could not be told apart from pages not reached yet. Raise --max to check.",
+        "affects": 0,
+        "urls": []
+      },
+      {
+        "level": "info",
+        "rule": "external-links",
+        "message": "70 link(s) to other hosts were not followed or checked",
+        "affects": 0,
+        "urls": []
+      }
+    ],
+    "crawlStats": null,
+    "sitemapFindings": [
+      {
+        "level": "error",
+        "rule": "loc-noindex",
+        "message": "http://127.0.0.1:9411/cart/: <meta name=\"robots\" content=\"max-image-preview:large, noindex, follow\"> (noindex for search engines)"
+      },
+      {
+        "level": "error",
+        "rule": "loc-redirect",
+        "message": "http://127.0.0.1:9411/checkout/: redirects (302) to http://127.0.0.1:9411/cart/; list the final URL instead"
+      },
+      {
+        "level": "error",
+        "rule": "loc-noindex",
+        "message": "http://127.0.0.1:9411/my-account/: <meta name=\"robots\" content=\"max-image-preview:large, noindex, follow\"> (noindex for search engines)"
+      },
+      {
+        "level": "warn",
+        "rule": "lastmod-restamp",
+        "message": "11 of 11 URLs in http://127.0.0.1:9411/wp-sitemap-posts-page-1.xml (100%) share lastmod 2026-12-09. That is what a build stamping every URL looks like; Google uses lastmod only when it is consistently accurate."
+      },
+      {
+        "level": "warn",
+        "rule": "lastmod-restamp",
+        "message": "27 of 27 URLs in http://127.0.0.1:9411/wp-sitemap-posts-product-1.xml (100%) share lastmod 2026-12-09. That is what a build stamping every URL looks like; Google uses lastmod only when it is consistently accurate."
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/hello-world/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/sample-page/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/privacy-policy/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/cart/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/my-account/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/size-guide-and-care/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/about/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/shipping-and-returns/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/contact/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/v-neck-t-shirt/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/hoodie/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/hoodie-with-logo/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/t-shirt/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/beanie/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/belt/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/cap/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/sunglasses/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/hoodie-with-pocket/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/hoodie-with-zipper/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/long-sleeve-tee/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/polo/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/album/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/single/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/t-shirt-with-logo/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/beanie-with-logo/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/logo-collection/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/wordpress-pennant/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/sweater/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/blouse/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/shirt/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/socks/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/shoes/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/shirt-cream/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/jacket/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/shirt-green/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/product/hat/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/category/uncategorized/: no canonical"
+      },
+      {
+        "level": "warn",
+        "rule": "loc-canonical",
+        "message": "http://127.0.0.1:9411/author/admin/: no canonical"
+      },
+      {
+        "level": "info",
+        "rule": "lastmod-missing",
+        "message": "11 of 50 URLs have no lastmod"
+      }
+    ],
+    "sitemapExitCode": 1,
+    "crawlersFindings": [
+      {
+        "level": "warn",
+        "rule": "search-bot-blocked",
+        "message": "OAI-SearchBot is disallowed from / (its own group, rule \"disallow: /\"). OAI-SearchBot surfaces websites in ChatGPT search; OpenAI says opted-out sites \"will not be shown in ChatGPT search answers, though can still appear as navigational links\"."
+      },
+      {
+        "level": "warn",
+        "rule": "search-bot-blocked",
+        "message": "PerplexityBot is disallowed from / (its own group, rule \"disallow: /\"). PerplexityBot surfaces and links websites in Perplexity search results; Perplexity says \"It is not used to crawl content for AI foundation models.\""
+      },
+      {
+        "level": "info",
+        "rule": "robots-not-enforced",
+        "message": "OAI-SearchBot: robots.txt disallows it and the server still served the page (200 ok); compliant crawlers stay away regardless"
+      },
+      {
+        "level": "info",
+        "rule": "robots-not-enforced",
+        "message": "PerplexityBot: robots.txt disallows it and the server still served the page (200 ok); compliant crawlers stay away regardless"
+      },
+      {
+        "level": "info",
+        "rule": "probe-caveat",
+        "message": "probes send each crawler's user agent from this machine's IP. Sites that verify crawlers by IP or reverse DNS can treat a probe differently from the real crawler."
+      },
+      {
+        "level": "info",
+        "rule": "llms-txt",
+        "message": "no /llms.txt (HTTP 404). Not a fault: no major AI search engine documents using it, and Google says it neither helps nor hurts Search."
+      }
+    ],
+    "gscExitCode": 0
+  },
+  "httpProbesSummary": {
+    "robotsStatus": 200,
+    "sitemapChildren": [
+      "http://127.0.0.1:9411/wp-sitemap-posts-post-1.xml",
+      "http://127.0.0.1:9411/wp-sitemap-posts-page-1.xml",
+      "http://127.0.0.1:9411/wp-sitemap-posts-product-1.xml",
+      "http://127.0.0.1:9411/wp-sitemap-taxonomies-category-1.xml",
+      "http://127.0.0.1:9411/wp-sitemap-taxonomies-product_cat-1.xml",
+      "http://127.0.0.1:9411/wp-sitemap-users-1.xml"
+    ],
+    "shoppingFeedValid": false,
+    "shoppingFeedItems": 0,
+    "oldCatalogHops": 2,
+    "oldCatalogInitialStatus": 302,
+    "retiredStatus": 200,
+    "true404Status": 404,
+    "facetColorCanonical": "http://127.0.0.1:9411/shop/?filter_color=blue",
+    "facetColorRobots": "max-image-preview:large",
+    "sortPriceCanonical": "http://127.0.0.1:9411/shop/?orderby=price",
+    "sortPriceRobots": "max-image-preview:large",
+    "page2Canonical": "http://127.0.0.1:9411/shop/page/2/"
+  },
+  "playwrightSummary": {
+    "preConsentCheck": {
+      "cookieNamesBeforeAction": [
+        "sbjs_migrations",
+        "sbjs_current_add",
+        "sbjs_first_add",
+        "sbjs_current",
+        "sbjs_first",
+        "sbjs_udata",
+        "sbjs_session",
+        "_ga_demo_wc"
+      ],
+      "hasTrackingCookieBeforeConsent": true,
+      "consentBannerVisible": false
+    },
+    "checkoutFlow": {
+      "selectedVariantPrice": "$15.00",
+      "cartItemCount": 2,
+      "stockBefore": "12 in stock",
+      "orderReceivedUrl": "http://127.0.0.1:9411/checkout/order-received/102/?key=wc_order_Pbz8xhaj6SlP4&demo_email=audit-buyer%40example.invalid",
+      "orderId": 102,
+      "orderPagePiiLeakInUrl": true,
+      "stockAfter": "11 in stock",
+      "telemetryDebug": null
+    },
+    "adminRegression": {
+      "orderFoundInAdmin": true
+    },
+    "externalNetworkRequestsCount": 12
+  },
+  "lighthouse": {
+    "home": {
+      "mobileMedian": {
+        "performance": 63,
+        "accessibility": 93,
+        "bestPractices": 100,
+        "seo": 75,
+        "fcpMs": 3776,
+        "lcpMs": 4976,
+        "cls": 0.1323,
+        "tbtMs": 0
+      },
+      "desktopMedian": {
+        "performance": 80,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 75,
+        "fcpMs": 788,
+        "lcpMs": 1006,
+        "cls": 0.2232,
+        "tbtMs": 0
+      },
+      "mobileRuns": [
+        {
+          "exitCode": 0,
+          "durationMs": 26602,
+          "categories": {
+            "performance": 63,
+            "accessibility": 93,
+            "bestPractices": 100,
+            "seo": 75
+          },
+          "metrics": {
+            "fcpMs": 3773,
+            "lcpMs": 4973,
+            "cls": 0.1323,
+            "tbtMs": 0,
+            "speedIndexMs": 7085,
+            "ttfbMs": 3583
+          },
+          "robotsTxtAuditScore": 0,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 24489,
+          "categories": {
+            "performance": 63,
+            "accessibility": 93,
+            "bestPractices": 100,
+            "seo": 75
+          },
+          "metrics": {
+            "fcpMs": 3776,
+            "lcpMs": 4976,
+            "cls": 0.1323,
+            "tbtMs": 0,
+            "speedIndexMs": 6786,
+            "ttfbMs": 3433
+          },
+          "robotsTxtAuditScore": 0,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 24571,
+          "categories": {
+            "performance": 62,
+            "accessibility": 93,
+            "bestPractices": 100,
+            "seo": 75
+          },
+          "metrics": {
+            "fcpMs": 3788,
+            "lcpMs": 4988,
+            "cls": 0.1323,
+            "tbtMs": 0,
+            "speedIndexMs": 7442,
+            "ttfbMs": 3767
+          },
+          "robotsTxtAuditScore": 0,
+          "stderrSnippet": ""
+        }
+      ],
+      "desktopRuns": [
+        {
+          "exitCode": 0,
+          "durationMs": 24653,
+          "categories": {
+            "performance": 80,
+            "accessibility": 96,
+            "bestPractices": 100,
+            "seo": 75
+          },
+          "metrics": {
+            "fcpMs": 786,
+            "lcpMs": 1006,
+            "cls": 0.2232,
+            "tbtMs": 0,
+            "speedIndexMs": 2936,
+            "ttfbMs": 3700
+          },
+          "robotsTxtAuditScore": 0,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 24933,
+          "categories": {
+            "performance": 80,
+            "accessibility": 96,
+            "bestPractices": 100,
+            "seo": 75
+          },
+          "metrics": {
+            "fcpMs": 788,
+            "lcpMs": 988,
+            "cls": 0.2232,
+            "tbtMs": 0,
+            "speedIndexMs": 2821,
+            "ttfbMs": 3498
+          },
+          "robotsTxtAuditScore": 0,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 24433,
+          "categories": {
+            "performance": 79,
+            "accessibility": 96,
+            "bestPractices": 100,
+            "seo": 75
+          },
+          "metrics": {
+            "fcpMs": 793,
+            "lcpMs": 1033,
+            "cls": 0.2231,
+            "tbtMs": 0,
+            "speedIndexMs": 3129,
+            "ttfbMs": 3939
+          },
+          "robotsTxtAuditScore": 0,
+          "stderrSnippet": ""
+        }
+      ]
+    },
+    "product": {
+      "mobileMedian": {
+        "performance": 64,
+        "accessibility": 93,
+        "bestPractices": 96,
+        "seo": 83,
+        "fcpMs": 3928,
+        "lcpMs": 5728,
+        "cls": 0.0001,
+        "tbtMs": 0
+      },
+      "desktopMedian": {
+        "performance": 90,
+        "accessibility": 97,
+        "bestPractices": 96,
+        "seo": 83,
+        "fcpMs": 788,
+        "lcpMs": 1108,
+        "cls": 0,
+        "tbtMs": 0
+      },
+      "mobileRuns": [
+        {
+          "exitCode": 0,
+          "durationMs": 23998,
+          "categories": {
+            "performance": 64,
+            "accessibility": 93,
+            "bestPractices": 96,
+            "seo": 83
+          },
+          "metrics": {
+            "fcpMs": 3928,
+            "lcpMs": 5728,
+            "cls": 0.0001,
+            "tbtMs": 0,
+            "speedIndexMs": 7855,
+            "ttfbMs": 3838
+          },
+          "robotsTxtAuditScore": 0,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 24777,
+          "categories": {
+            "performance": 64,
+            "accessibility": 93,
+            "bestPractices": 96,
+            "seo": 83
+          },
+          "metrics": {
+            "fcpMs": 3927,
+            "lcpMs": 5427,
+            "cls": 0.0001,
+            "tbtMs": 3,
+            "speedIndexMs": 8517,
+            "ttfbMs": 3795
+          },
+          "robotsTxtAuditScore": 0,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 24033,
+          "categories": {
+            "performance": 64,
+            "accessibility": 93,
+            "bestPractices": 96,
+            "seo": 83
+          },
+          "metrics": {
+            "fcpMs": 3928,
+            "lcpMs": 5803,
+            "cls": 0.0001,
+            "tbtMs": 0,
+            "speedIndexMs": 7462,
+            "ttfbMs": 3482
+          },
+          "robotsTxtAuditScore": 0,
+          "stderrSnippet": ""
+        }
+      ],
+      "desktopRuns": [
+        {
+          "exitCode": 0,
+          "durationMs": 23922,
+          "categories": {
+            "performance": 90,
+            "accessibility": 97,
+            "bestPractices": 96,
+            "seo": 83
+          },
+          "metrics": {
+            "fcpMs": 788,
+            "lcpMs": 1108,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 2963,
+            "ttfbMs": 3727
+          },
+          "robotsTxtAuditScore": 0,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 24229,
+          "categories": {
+            "performance": 90,
+            "accessibility": 97,
+            "bestPractices": 96,
+            "seo": 83
+          },
+          "metrics": {
+            "fcpMs": 791,
+            "lcpMs": 1111,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 2912,
+            "ttfbMs": 3594
+          },
+          "robotsTxtAuditScore": 0,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 23782,
+          "categories": {
+            "performance": 91,
+            "accessibility": 97,
+            "bestPractices": 96,
+            "seo": 83
+          },
+          "metrics": {
+            "fcpMs": 787,
+            "lcpMs": 1107,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 2736,
+            "ttfbMs": 3303
+          },
+          "robotsTxtAuditScore": 0,
+          "stderrSnippet": ""
+        }
+      ]
+    }
+  }
+}

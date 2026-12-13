@@ -1,0 +1,9 @@
+wp-site/
+tools/
+backups/
+*.sqlite
+*.zip
+*.log
+node_modules/
+vendor-pins/product-images/
+custom-assets/images/products-webp/

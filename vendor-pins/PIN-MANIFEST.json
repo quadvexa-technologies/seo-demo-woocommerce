@@ -1,0 +1,253 @@
+{
+  "generatedAt": "2026-12-09T06:32:02.995Z",
+  "artifacts": [
+    {
+      "name": "woocommerce.11.3.1.zip",
+      "url": "https://github.com/woocommerce/woocommerce/releases/download/11.3.1/woocommerce.zip",
+      "bytes": 16848204,
+      "sha256": "8fe15ed36796eefd8aebc84363520ea10b95e034071353ba3e4773333f09f278"
+    },
+    {
+      "name": "storefront.4.6.2.zip",
+      "url": "https://github.com/woocommerce/storefront/releases/download/4.6.2/storefront.zip",
+      "bytes": 2926453,
+      "sha256": "ec73b12166d89a135cef4dacc65cd70942d96974c1a05da196e056fc6a021170"
+    },
+    {
+      "name": "sample_products.csv",
+      "url": "https://raw.githubusercontent.com/woocommerce/woocommerce/11.3.1/plugins/woocommerce/sample-data/sample_products.csv",
+      "bytes": 18265,
+      "sha256": "1d6f48b6f33fdc04615a9722c59f8cb8a07ed62e94a1dc3237313983d1884721"
+    },
+    {
+      "name": "sample_tax_rates.csv",
+      "url": "https://raw.githubusercontent.com/woocommerce/woocommerce/11.3.1/plugins/woocommerce/sample-data/sample_tax_rates.csv",
+      "bytes": 266,
+      "sha256": "fa900ba4af51b8369ea80999a2fa0a6308c54cf71cce8e11a4ee81726b708461"
+    },
+    {
+      "name": "experimental_fashion_sample_9_products.csv",
+      "url": "https://raw.githubusercontent.com/woocommerce/woocommerce/11.3.1/plugins/woocommerce/sample-data/experimental_fashion_sample_9_products.csv",
+      "bytes": 6275,
+      "sha256": "04a05756c94e106b8cb014cf2fb052c34e962d51af9579616e3917e204a6098b"
+    },
+    {
+      "name": "woocommerce-readme.txt",
+      "url": "https://raw.githubusercontent.com/woocommerce/woocommerce/11.3.1/plugins/woocommerce/readme.txt",
+      "bytes": 25434,
+      "sha256": "5e7182e1b5b276f26a41b951358a29394b33ab2796e969c5b5f7278f9ddb6402"
+    },
+    {
+      "name": "woocommerce-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/woocommerce/woocommerce/11.3.1/license.txt",
+      "bytes": 19288,
+      "sha256": "0456bc198ec932405f567d2cea8f0f2cf7cb5b05ed5a321c3ce112a3eefdda1d"
+    },
+    {
+      "name": "storefront-README.txt",
+      "url": "https://raw.githubusercontent.com/woocommerce/storefront/4.6.2/README.txt",
+      "bytes": 58052,
+      "sha256": "267df05371a7131a1327a6d6ceaddb5807ea1bd011493870eea59e25056f0ea6"
+    },
+    {
+      "name": "autodescription.5.2.3.zip",
+      "url": "local copy from demo-01-wordpress/vendor-pins/autodescription.5.2.3.zip",
+      "bytes": 848116,
+      "sha256": "c15c3896505d228d69f901753c280746764055d12c711118ed497fdf15ad06bf"
+    }
+  ],
+  "productImages": [
+    {
+      "file": "vneck-tee-2.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/vneck-tee-2.jpg",
+      "bytes": 49497,
+      "sha256": "285bf885362390b11d6768d3d45688b2d11fde6fb2ef35a471709c0ec2c35efa"
+    },
+    {
+      "file": "vnech-tee-green-1.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/vnech-tee-green-1.jpg",
+      "bytes": 102362,
+      "sha256": "7cb57330405a01c8d6c46223a9a4576a7c3870d8b25a33fbe124392640dca079"
+    },
+    {
+      "file": "vnech-tee-blue-1.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/vnech-tee-blue-1.jpg",
+      "bytes": 120226,
+      "sha256": "4d70c9e4cb47a88a32e09498219a8856001fde3a03887d67b5bf50389d590b18"
+    },
+    {
+      "file": "hoodie-2.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/hoodie-2.jpg",
+      "bytes": 46079,
+      "sha256": "b5fed7783f1a74db29545c3238db33db928931067f3b16064d923735e533a18a"
+    },
+    {
+      "file": "hoodie-blue-1.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/hoodie-blue-1.jpg",
+      "bytes": 101298,
+      "sha256": "10e3e3ebe2eeaf3ebf0fdccef91ac730eba54d83dd5fdaf14d34b286af431339"
+    },
+    {
+      "file": "hoodie-green-1.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/hoodie-green-1.jpg",
+      "bytes": 98498,
+      "sha256": "c4ab4b68729593deacf9b81148f99775a2f7c2ff9a7b00bfb6c25114daac8012"
+    },
+    {
+      "file": "hoodie-with-logo-2.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/hoodie-with-logo-2.jpg",
+      "bytes": 46969,
+      "sha256": "701c96c34d25b88601554060f005f7728b9d9e92c4a4775dc67a05e3edae01b2"
+    },
+    {
+      "file": "tshirt-2.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/tshirt-2.jpg",
+      "bytes": 41155,
+      "sha256": "c0ab1e991ecc12d5bdcf25197be1aa63dce53653d9b9d60e0b270561864e8d56"
+    },
+    {
+      "file": "beanie-2.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/beanie-2.jpg",
+      "bytes": 31568,
+      "sha256": "b505d4fb5fb7e1d878a0b7d6cedccbc783fdfbd4de0835396a410c27eaa7123c"
+    },
+    {
+      "file": "belt-2.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/belt-2.jpg",
+      "bytes": 37339,
+      "sha256": "9ed0a75f7ee4537e665f1e7db59911e6596af3cf849738eb3473a0cea74427a7"
+    },
+    {
+      "file": "cap-2.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/cap-2.jpg",
+      "bytes": 37675,
+      "sha256": "b6f26b14c5f67b1f0bd7a32ed14c0353d41771cc9b2f38b61ca6e23e36514322"
+    },
+    {
+      "file": "sunglasses-2.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/sunglasses-2.jpg",
+      "bytes": 24691,
+      "sha256": "179c1827f71093eb0d639e30f1f96622a737e56ec45d36e3573a3c4cdb4eb6af"
+    },
+    {
+      "file": "hoodie-with-pocket-2.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/hoodie-with-pocket-2.jpg",
+      "bytes": 43268,
+      "sha256": "d12f1442447aafcdaf5f46ff8a303eff941dfc63227d2f6b1820aaff839ea8fb"
+    },
+    {
+      "file": "hoodie-with-zipper-2.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/hoodie-with-zipper-2.jpg",
+      "bytes": 56609,
+      "sha256": "d76412c72f776d7c4763303c0e8bc8508ce2b5c1317b45f087e3ca6cf7e102a5"
+    },
+    {
+      "file": "long-sleeve-tee-2.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/long-sleeve-tee-2.jpg",
+      "bytes": 51118,
+      "sha256": "b1721b5c275c2c82c5486bef5c59201f03b9c8f7a12db184ddf1157092c7e07c"
+    },
+    {
+      "file": "polo-2.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/polo-2.jpg",
+      "bytes": 44409,
+      "sha256": "d91f57e7e174c47b50f6a22c22857ae091da09b20d768eb4c567ccdeb4c0b9af"
+    },
+    {
+      "file": "album-1.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2022/05/album-1.jpg",
+      "bytes": 120010,
+      "sha256": "1053f170771f6a6e8684ae04b7f402e3a2792d50f4d33169064aa59b0bac90c5"
+    },
+    {
+      "file": "single-1.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/single-1.jpg",
+      "bytes": 124720,
+      "sha256": "8cd48bda656e24b9235146c84703bdbef4ae85fc16583a2fc83839b94fb13b9d"
+    },
+    {
+      "file": "t-shirt-with-logo-1.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/t-shirt-with-logo-1.jpg",
+      "bytes": 67833,
+      "sha256": "52e42ac9fbc41dadada5f34e3193bfefe81720414d3bfdcb16e902600ec57caa"
+    },
+    {
+      "file": "beanie-with-logo-1.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/beanie-with-logo-1.jpg",
+      "bytes": 45371,
+      "sha256": "ab64644ec96d639e499b5b585b1f9035995f20ae3215f28446dbde0c39dcafdd"
+    },
+    {
+      "file": "logo-1.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/logo-1.jpg",
+      "bytes": 139907,
+      "sha256": "197a076aaba6b7cb3ae6edbb5e1b3fea9240147c8d0530f683d9bcb77fa8503b"
+    },
+    {
+      "file": "pennant-1.jpg",
+      "sourceUrl": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/pennant-1.jpg",
+      "bytes": 56755,
+      "sha256": "39141f4f292e8a3a204e0183515309f13ff1aef88afd5f934890a9b5c9816640"
+    },
+    {
+      "file": "167113823-3f0757ff-c7c2-44d0-a1e9-0b006772b39a.jpeg",
+      "sourceUrl": "https://woocommerce.com/wp-content/plugins/wccom-plugins/sample-products/images/167113823-3f0757ff-c7c2-44d0-a1e9-0b006772b39a.jpeg",
+      "bytes": 25844,
+      "sha256": "64a6b8a4a1d3754ddd67a9f78b90bb8df360c6ae8e1dbefa09489315172d0e67"
+    },
+    {
+      "file": "167113851-84b1da86-5c2a-4cce-9deb-4444848778d4.jpeg",
+      "sourceUrl": "https://woocommerce.com/wp-content/plugins/wccom-plugins/sample-products/images/167113851-84b1da86-5c2a-4cce-9deb-4444848778d4.jpeg",
+      "bytes": 36580,
+      "sha256": "41c4e0a5658bb858546cefe0b84b0dce141dbc443d5000b3ecca39bb0b8c1e57"
+    },
+    {
+      "file": "167113836-efdbde32-7863-4a24-9d2d-979025b51260.jpeg",
+      "sourceUrl": "https://woocommerce.com/wp-content/plugins/wccom-plugins/sample-products/images/167113836-efdbde32-7863-4a24-9d2d-979025b51260.jpeg",
+      "bytes": 24618,
+      "sha256": "218efb28302464221b8596728e66b915c2d5ad6afe10936a64a2a2e9e9efc4a0"
+    },
+    {
+      "file": "167113854-b669deff-4c3e-4bb0-b00f-96cfbdc4087e.jpeg",
+      "sourceUrl": "https://woocommerce.com/wp-content/plugins/wccom-plugins/sample-products/images/167113854-b669deff-4c3e-4bb0-b00f-96cfbdc4087e.jpeg",
+      "bytes": 58528,
+      "sha256": "1e622d96c810db58fd5d3b64c32fd2e19019f4f12e52296f406c0acf0703f09f"
+    },
+    {
+      "file": "167113857-839785e4-d25a-45f0-b647-cd8d9be8bc2d.jpeg",
+      "sourceUrl": "https://woocommerce.com/wp-content/plugins/wccom-plugins/sample-products/images/167113857-839785e4-d25a-45f0-b647-cd8d9be8bc2d.jpeg",
+      "bytes": 20553,
+      "sha256": "21483c8dab0fd37a67c3c6720af05b4db64a24cd7ba222429a905d93ac91c4a2"
+    },
+    {
+      "file": "167113861-531ebbcd-f9b5-4c18-b5c7-a878d5017ca2.jpeg",
+      "sourceUrl": "https://woocommerce.com/wp-content/plugins/wccom-plugins/sample-products/images/167113861-531ebbcd-f9b5-4c18-b5c7-a878d5017ca2.jpeg",
+      "bytes": 16416,
+      "sha256": "2ee769e30678dbb7c3a7dc49cb922c6a1a06d29ea2049e154598b4609d1199c7"
+    },
+    {
+      "file": "167113864-14d59cf5-1233-4053-8193-070413ea3434.jpeg",
+      "sourceUrl": "https://woocommerce.com/wp-content/plugins/wccom-plugins/sample-products/images/167113864-14d59cf5-1233-4053-8193-070413ea3434.jpeg",
+      "bytes": 37726,
+      "sha256": "59aa931e9b38ef6888913fa28e68c7dd31974ef11297e13e1626f93a985412d4"
+    },
+    {
+      "file": "167113817-0fd3751e-b81b-4def-be53-040d8fa049f2.jpeg",
+      "sourceUrl": "https://woocommerce.com/wp-content/plugins/wccom-plugins/sample-products/images/167113817-0fd3751e-b81b-4def-be53-040d8fa049f2.jpeg",
+      "bytes": 16707,
+      "sha256": "ecbad48ff873527acd012e09d1550053c55eb83d8b776fac7616b08a46c302ff"
+    },
+    {
+      "file": "167113801-fd8243b7-8465-4f82-86c1-2c54797fe296.jpeg",
+      "sourceUrl": "https://woocommerce.com/wp-content/plugins/wccom-plugins/sample-products/images/167113801-fd8243b7-8465-4f82-86c1-2c54797fe296.jpeg",
+      "bytes": 23657,
+      "sha256": "d590b5f8f06e6cf63310a084a238991b8b66d42d56e0e992ae3ea9636cdc96b1"
+    },
+    {
+      "file": "167113811-0be977aa-edfe-4a09-b36d-a62f02de4a29.jpeg",
+      "sourceUrl": "https://woocommerce.com/wp-content/plugins/wccom-plugins/sample-products/images/167113811-0be977aa-edfe-4a09-b36d-a62f02de4a29.jpeg",
+      "bytes": 28251,
+      "sha256": "14af14ebb7b71df4b0a32d31ba7d8df82a7d18f47e56143a4bc0b5ea46587717"
+    }
+  ]
+}

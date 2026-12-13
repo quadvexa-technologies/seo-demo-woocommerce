@@ -1,0 +1,819 @@
+{
+  "auditedAt": "2026-12-09T08:44:04.622Z",
+  "mode": "post-fix",
+  "strictLoopbackListeners": [
+    {
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 9411,
+      "OwningProcess": 12864
+    }
+  ],
+  "rankxSummary": {
+    "pageReports": [
+      {
+        "slug": "home",
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/",
+        "title": "VexaCraft Outfitters | Simulated Apparel & Indie Audio Store",
+        "description": "Shop 25 simulated apparel, headwear, hoodies, and indie audio products in USD with verified specs, clear size guides, and offline HPOS order workflows.",
+        "canonical": "http://127.0.0.1:9411/",
+        "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "words": 292,
+        "chars": 1997,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ListItem",
+          "OnlineStore",
+          "Organization",
+          "PostalAddress",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 0,
+          "info": 4
+        },
+        "findingRules": [
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      {
+        "slug": "shop",
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/shop/",
+        "title": "Shop Full Apparel & Audio Catalog | VexaCraft Outfitters",
+        "description": "Browse cotton tees, fleece hoodies, knit sweaters, outerwear, accessories, and digital indie tracks across 7 structured WooCommerce categories.",
+        "canonical": "http://127.0.0.1:9411/shop/",
+        "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "words": 364,
+        "chars": 2261,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ListItem",
+          "OnlineStore",
+          "Organization",
+          "PostalAddress",
+          "ReadAction",
+          "SearchAction",
+          "WebSite"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 0,
+          "info": 4
+        },
+        "findingRules": [
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      {
+        "slug": "category-clothing",
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/product-category/clothing/",
+        "title": "Category: Clothing - VexaCraft Outfitters",
+        "description": "Explore VexaCraft Outfitters simulated clothing collection spanning organic cotton tees, heavyweight hoodies, knitwear sweaters, and button-up shirts with clear\u2026",
+        "canonical": "http://127.0.0.1:9411/product-category/clothing/",
+        "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "words": 387,
+        "chars": 2453,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ListItem",
+          "OnlineStore",
+          "Organization",
+          "PostalAddress",
+          "SearchAction",
+          "WebSite"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 0,
+          "info": 5
+        },
+        "findingRules": [
+          "info:server-text",
+          "info:meta-description-length",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      {
+        "slug": "product-hoodie-logo",
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/product/hoodie-with-logo/",
+        "title": "Hoodie with Logo ($45.00 USD) | VexaCraft Outfitters",
+        "description": "Buy Hoodie with Logo (SKU woo-hoodie-with-logo) for $45.00 USD at VexaCraft Outfitters. In stock for offline demo checkout with clear size charts and demo checkout.",
+        "canonical": "http://127.0.0.1:9411/product/hoodie-with-logo/",
+        "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "words": 474,
+        "chars": 3275,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 3,
+        "jsonLdTypes": [
+          "Brand",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ListItem",
+          "Offer",
+          "OnlineStore",
+          "Organization",
+          "PostalAddress",
+          "Product",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 0,
+          "info": 5
+        },
+        "findingRules": [
+          "info:server-text",
+          "info:meta-description-length",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      {
+        "slug": "product-vneck-tee",
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/product/v-neck-t-shirt/",
+        "title": "V-Neck T-Shirt ($15.00 USD) | VexaCraft Outfitters",
+        "description": "Buy V-Neck T-Shirt (SKU woo-vneck-tee) for $15.00 USD at VexaCraft Outfitters. In stock for offline demo checkout with clear size charts and demo checkout.",
+        "canonical": "http://127.0.0.1:9411/product/v-neck-t-shirt/",
+        "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "words": 483,
+        "chars": 3338,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 3,
+        "jsonLdTypes": [
+          "Brand",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ListItem",
+          "Offer",
+          "OnlineStore",
+          "Organization",
+          "PostalAddress",
+          "Product",
+          "ProductGroup",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 0,
+          "info": 4
+        },
+        "findingRules": [
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      {
+        "slug": "product-jacket",
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/product/jacket/",
+        "title": "Jacket ($25.00 USD) | VexaCraft Outfitters",
+        "description": "Buy Jacket (SKU woo-fashion-jacket) for $25.00 USD at VexaCraft Outfitters. Currently marked out of stock with in-stock alternatives listed with clear size charts and demo checkout.",
+        "canonical": "http://127.0.0.1:9411/product/jacket/",
+        "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "words": 435,
+        "chars": 3102,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 3,
+        "jsonLdTypes": [
+          "Brand",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ListItem",
+          "Offer",
+          "OnlineStore",
+          "Organization",
+          "PostalAddress",
+          "Product",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 0,
+          "info": 5
+        },
+        "findingRules": [
+          "info:server-text",
+          "info:meta-description-length",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      {
+        "slug": "size-guide",
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/size-guide-and-care/",
+        "title": "Apparel Size Guide & Fabric Care Chart | VexaCraft Outfitters",
+        "description": "Find exact chest and length measurements in inches for Small, Medium, and Large tees, sweaters, and hoodies plus machine-wash fabric care tips.",
+        "canonical": "http://127.0.0.1:9411/size-guide-and-care/",
+        "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "words": 296,
+        "chars": 1964,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ListItem",
+          "OnlineStore",
+          "Organization",
+          "PostalAddress",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 0,
+          "info": 5
+        },
+        "findingRules": [
+          "info:server-text",
+          "info:title-length",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      {
+        "slug": "contact",
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/contact/",
+        "title": "Contact Customer Support (Local Demo) | VexaCraft Outfitters",
+        "description": "Contact VexaCraft Outfitters support regarding sizing, product care, or simulated demo orders. Messages save strictly to the local SQLite database.",
+        "canonical": "http://127.0.0.1:9411/contact/",
+        "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "words": 249,
+        "chars": 1757,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ListItem",
+          "OnlineStore",
+          "Organization",
+          "PostalAddress",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 0,
+          "info": 4
+        },
+        "findingRules": [
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      }
+    ],
+    "crawlFindings": [
+      {
+        "level": "warn",
+        "rule": "not-in-sitemap",
+        "message": "2 indexable pages linked internally are not in the sitemap: http://127.0.0.1:9411/shop/page/2/, http://127.0.0.1:9411/product-category/clothing/page/2/. List every canonical URL you want indexed.",
+        "affects": 2,
+        "urls": [
+          "http://127.0.0.1:9411/shop/page/2/",
+          "http://127.0.0.1:9411/product-category/clothing/page/2/"
+        ]
+      },
+      {
+        "level": "warn",
+        "rule": "sitemap-orphan",
+        "message": "2 sitemap URLs are not linked from any page reachable from the start URL: http://127.0.0.1:9411/about/, http://127.0.0.1:9411/product/hoodie-with-pocket/. A page found only through the sitemap gets no internal link signals.",
+        "affects": 2,
+        "urls": [
+          "http://127.0.0.1:9411/about/",
+          "http://127.0.0.1:9411/product/hoodie-with-pocket/"
+        ]
+      },
+      {
+        "level": "info",
+        "rule": "robots-blocked",
+        "message": "154 internal URL(s) are disallowed by robots.txt for this tool and were not fetched, e.g. http://127.0.0.1:9411/cart/, http://127.0.0.1:9411/?add-to-cart=30, http://127.0.0.1:9411/?add-to-cart=79",
+        "affects": 154,
+        "urls": []
+      },
+      {
+        "level": "info",
+        "rule": "external-links",
+        "message": "46 link(s) to other hosts were not followed or checked",
+        "affects": 0,
+        "urls": []
+      }
+    ],
+    "crawlStats": null,
+    "sitemapFindings": [
+      {
+        "level": "info",
+        "rule": "lastmod-missing",
+        "message": "9 of 41 URLs have no lastmod"
+      }
+    ],
+    "sitemapExitCode": 0,
+    "crawlersFindings": [
+      {
+        "level": "info",
+        "rule": "control-token-set",
+        "message": "Google-Extended is disallowed (its own group, rule \"disallow: /\"). Blocking Google-Extended does not remove a site from AI Overviews. Search Console's Search generative AI setting does, and so do snippet controls and noindex."
+      },
+      {
+        "level": "info",
+        "rule": "fallback-group",
+        "message": "Google-CloudVertexBot has no group of its own and follows the Googlebot group. Documented by Google: the crawler answers to both Google-CloudVertexBot and Googlebot, so with no group of its own it follows the Googlebot group."
+      },
+      {
+        "level": "info",
+        "rule": "fallback-group",
+        "message": "Amzn-SearchBot has no group of its own and follows the Googlebot group. Amazon does not say which search bots it means. This checker uses the Googlebot group when one exists, then the Bingbot group, then the * group, so treat a fallback verdict as an inference from Amazon's wording."
+      },
+      {
+        "level": "info",
+        "rule": "fallback-group",
+        "message": "Applebot has no group of its own and follows the Googlebot group. Documented by Apple: with no Applebot group, Applebot follows the Googlebot group."
+      },
+      {
+        "level": "info",
+        "rule": "training-bots-blocked",
+        "message": "2 training crawler(s) disallowed from /: GPTBot, CCBot. Opting out of training is a choice, not a fault, and does not remove the site from those vendors' search bots."
+      },
+      {
+        "level": "info",
+        "rule": "robots-not-enforced",
+        "message": "GPTBot: robots.txt disallows it and the server still served the page (200 ok); compliant crawlers stay away regardless"
+      },
+      {
+        "level": "info",
+        "rule": "robots-not-enforced",
+        "message": "CCBot: robots.txt disallows it and the server still served the page (200 ok); compliant crawlers stay away regardless"
+      },
+      {
+        "level": "info",
+        "rule": "probe-caveat",
+        "message": "probes send each crawler's user agent from this machine's IP. Sites that verify crawlers by IP or reverse DNS can treat a probe differently from the real crawler."
+      },
+      {
+        "level": "info",
+        "rule": "llms-txt",
+        "message": "/llms.txt present and well formed: \"VexaCraft Outfitters (Simulated Store)\", 1 section(s), 5 link(s). No major AI search engine documents reading it."
+      }
+    ],
+    "gscExitCode": 0
+  },
+  "httpProbesSummary": {
+    "robotsStatus": 200,
+    "sitemapChildren": [
+      "http://127.0.0.1:9411/wp-sitemap-posts-page-1.xml",
+      "http://127.0.0.1:9411/wp-sitemap-posts-product-1.xml",
+      "http://127.0.0.1:9411/wp-sitemap-taxonomies-product_cat-1.xml"
+    ],
+    "shoppingFeedValid": true,
+    "shoppingFeedItems": 32,
+    "oldCatalogHops": 1,
+    "oldCatalogInitialStatus": 301,
+    "retiredStatus": 410,
+    "true404Status": 404,
+    "facetColorCanonical": null,
+    "facetColorRobots": "noindex,max-snippet:-1,max-image-preview:large,max-video-preview:-1,follow",
+    "sortPriceCanonical": null,
+    "sortPriceRobots": "noindex,max-snippet:-1,max-image-preview:large,max-video-preview:-1,follow",
+    "page2Canonical": "http://127.0.0.1:9411/shop/page/2/"
+  },
+  "playwrightSummary": {
+    "preConsentCheck": {
+      "cookieNamesBeforeAction": [],
+      "hasTrackingCookieBeforeConsent": false,
+      "consentBannerVisible": true
+    },
+    "checkoutFlow": {
+      "selectedVariantPrice": "$15.00",
+      "cartItemCount": 2,
+      "stockBefore": "12 in stock",
+      "orderReceivedUrl": "http://127.0.0.1:9411/checkout/order-received/109/?key=wc_order_fDnPoo7A3pRbq",
+      "orderId": 109,
+      "orderPagePiiLeakInUrl": false,
+      "stockAfter": "11 in stock",
+      "telemetryDebug": {
+        "count": 8,
+        "events": [
+          {
+            "time": "2026-12-09T08:36:55+00:00",
+            "event": "view_item",
+            "path": "/product/v-neck-t-shirt/",
+            "order_id": null,
+            "value": null,
+            "currency": "USD"
+          },
+          {
+            "time": "2026-12-09T08:36:56+00:00",
+            "event": "consent_granted",
+            "path": "/",
+            "order_id": null,
+            "value": null,
+            "currency": "USD"
+          },
+          {
+            "time": "2026-12-09T08:37:14+00:00",
+            "event": "view_item",
+            "path": "/product/v-neck-t-shirt/",
+            "order_id": null,
+            "value": null,
+            "currency": "USD"
+          },
+          {
+            "time": "2026-12-09T08:37:22+00:00",
+            "event": "view_item",
+            "path": "/product/hoodie-with-logo/",
+            "order_id": null,
+            "value": null,
+            "currency": "USD"
+          },
+          {
+            "time": "2026-12-09T08:37:39+00:00",
+            "event": "view_item",
+            "path": "/product/hoodie-with-logo/",
+            "order_id": null,
+            "value": null,
+            "currency": "USD"
+          },
+          {
+            "time": "2026-12-09T08:37:59+00:00",
+            "event": "begin_checkout",
+            "path": "/checkout/",
+            "order_id": null,
+            "value": null,
+            "currency": "USD"
+          },
+          {
+            "time": "2026-12-09T08:38:14+00:00",
+            "event": "purchase",
+            "order_id": 109,
+            "value": 65,
+            "currency": "USD",
+            "pii": "omitted"
+          },
+          {
+            "time": "2026-12-09T08:38:33+00:00",
+            "event": "view_item",
+            "path": "/product/hoodie-with-logo/",
+            "order_id": null,
+            "value": null,
+            "currency": "USD"
+          }
+        ]
+      }
+    },
+    "adminRegression": {
+      "orderFoundInAdmin": true
+    },
+    "externalNetworkRequestsCount": 0
+  },
+  "lighthouse": {
+    "home": {
+      "mobileMedian": {
+        "performance": 76,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 100,
+        "fcpMs": 3790,
+        "lcpMs": 4390,
+        "cls": 0,
+        "tbtMs": 6
+      },
+      "desktopMedian": {
+        "performance": 98,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "fcpMs": 801,
+        "lcpMs": 981,
+        "cls": 0,
+        "tbtMs": 0
+      },
+      "mobileRuns": [
+        {
+          "exitCode": 0,
+          "durationMs": 28570,
+          "categories": {
+            "performance": 76,
+            "accessibility": 96,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "fcpMs": 3790,
+            "lcpMs": 4390,
+            "cls": 0,
+            "tbtMs": 6,
+            "speedIndexMs": 3790,
+            "ttfbMs": 236
+          },
+          "robotsTxtAuditScore": 1,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 18885,
+          "categories": {
+            "performance": 76,
+            "accessibility": 96,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "fcpMs": 3796,
+            "lcpMs": 4396,
+            "cls": 0,
+            "tbtMs": 13,
+            "speedIndexMs": 3796,
+            "ttfbMs": 185
+          },
+          "robotsTxtAuditScore": 1,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 36435,
+          "categories": {
+            "performance": 68,
+            "accessibility": 96,
+            "bestPractices": 100,
+            "seo": 92
+          },
+          "metrics": {
+            "fcpMs": 3784,
+            "lcpMs": 4384,
+            "cls": 0,
+            "tbtMs": 6,
+            "speedIndexMs": 11411,
+            "ttfbMs": 6404
+          },
+          "robotsTxtAuditScore": 0,
+          "stderrSnippet": ""
+        }
+      ],
+      "desktopRuns": [
+        {
+          "exitCode": 0,
+          "durationMs": 23003,
+          "categories": {
+            "performance": 98,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "fcpMs": 801,
+            "lcpMs": 981,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 979,
+            "ttfbMs": 109
+          },
+          "robotsTxtAuditScore": 1,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 22317,
+          "categories": {
+            "performance": 98,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "fcpMs": 788,
+            "lcpMs": 928,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 950,
+            "ttfbMs": 104
+          },
+          "robotsTxtAuditScore": 1,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 32503,
+          "categories": {
+            "performance": 97,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "fcpMs": 816,
+            "lcpMs": 996,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 1232,
+            "ttfbMs": 350
+          },
+          "robotsTxtAuditScore": 1,
+          "stderrSnippet": ""
+        }
+      ]
+    },
+    "product": {
+      "mobileMedian": {
+        "performance": 72,
+        "accessibility": 97,
+        "bestPractices": 100,
+        "seo": 100,
+        "fcpMs": 3930,
+        "lcpMs": 5130,
+        "cls": 0.0001,
+        "tbtMs": 1
+      },
+      "desktopMedian": {
+        "performance": 98,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "fcpMs": 791,
+        "lcpMs": 1031,
+        "cls": 0.0001,
+        "tbtMs": 0
+      },
+      "mobileRuns": [
+        {
+          "exitCode": 0,
+          "durationMs": 33321,
+          "categories": {
+            "performance": 63,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "fcpMs": 3990,
+            "lcpMs": 5190,
+            "cls": 0.0001,
+            "tbtMs": 8,
+            "speedIndexMs": 15508,
+            "ttfbMs": 8692
+          },
+          "robotsTxtAuditScore": 1,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 18945,
+          "categories": {
+            "performance": 72,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "fcpMs": 3927,
+            "lcpMs": 5127,
+            "cls": 0.0001,
+            "tbtMs": 1,
+            "speedIndexMs": 3927,
+            "ttfbMs": 95
+          },
+          "robotsTxtAuditScore": 1,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 19477,
+          "categories": {
+            "performance": 72,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "fcpMs": 3930,
+            "lcpMs": 5130,
+            "cls": 0.0001,
+            "tbtMs": 0,
+            "speedIndexMs": 3930,
+            "ttfbMs": 94
+          },
+          "robotsTxtAuditScore": 1,
+          "stderrSnippet": ""
+        }
+      ],
+      "desktopRuns": [
+        {
+          "exitCode": 0,
+          "durationMs": 19425,
+          "categories": {
+            "performance": 98,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "fcpMs": 791,
+            "lcpMs": 1031,
+            "cls": 0.0001,
+            "tbtMs": 0,
+            "speedIndexMs": 970,
+            "ttfbMs": 106
+          },
+          "robotsTxtAuditScore": 1,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 19555,
+          "categories": {
+            "performance": 98,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "fcpMs": 794,
+            "lcpMs": 1034,
+            "cls": 0.0001,
+            "tbtMs": 0,
+            "speedIndexMs": 1079,
+            "ttfbMs": 124
+          },
+          "robotsTxtAuditScore": 1,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 18926,
+          "categories": {
+            "performance": 98,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "fcpMs": 785,
+            "lcpMs": 1025,
+            "cls": 0.0001,
+            "tbtMs": 0,
+            "speedIndexMs": 861,
+            "ttfbMs": 95
+          },
+          "robotsTxtAuditScore": 1,
+          "stderrSnippet": ""
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+GNU GENERAL PUBLIC LICENSE Version 3 (or later)
+
+This demonstration extends WordPress / Storefront / WooCommerce components licensed under
+GPL-2.0-or-later and GPL-3.0-or-later. All Quadvexa-authored child-theme, custom plugin,
+cache drop-in, and remediation scripts in this repository are released under GPL-3.0-or-later
+to maintain full upstream compatibility.
+
+See `THIRD-PARTY-NOTICES.md` for complete component attribution, pinned hashes,
+and separation between upstream WordPress/WooCommerce/TSF code, custom assets,
+and synthetic business data.
